@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "nome": "Joao Silva",
+    "cpf": "00011122233",
+    "nascimento": "2025-10-09"
+  },
+  {
+    "id": 2,
+    "nome": "Maria Alvarêz",
+    "cpf": "00011122244",
+    "nascimento": "2003-10-09"
+  }
+]
